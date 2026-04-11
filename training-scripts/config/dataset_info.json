@@ -7,8 +7,8 @@
         "tools": "tools"
       }
     },
-    "message_sql_simple": {
-      "file_name": "output_sharegpt_simple.jsonl",
+    "message_sql_acc": {
+      "file_name": "output_sharegpt_acc.jsonl",
       "formatting": "sharegpt",
       "columns": {
         "messages": "conversations",

@@ -47,3 +47,6 @@ patch_file "$SCRIPT_DIR/config/qwen3_lora_sft.yaml" \
 
 patch_file "$SCRIPT_DIR/data/output_sharegpt_clean.jsonl" \
            "$SCRIPT_DIR/../LlamaFactory/data/output_sharegpt_clean.jsonl"
+
+patch_file "$SCRIPT_DIR/data/output_sharegpt_acc.jsonl" \
+           "$SCRIPT_DIR/../LlamaFactory/data/output_sharegpt_acc.jsonl"

@@ -13,7 +13,7 @@ pref_loss: sigmoid  # choices: [sigmoid (dpo), orpo, simpo]
 
 
 ### dataset
-dataset: message_sql_clean
+dataset: message_sql_acc
 template: qwen3
 cutoff_len: 20000
 max_samples: 50000
@@ -22,7 +22,7 @@ preprocessing_num_workers: 1
 dataloader_num_workers: 4
 
 ### output
-output_dir: saves/qwen3-4b-test/lora/sft
+output_dir: saves/qwen3-4b-acc/lora/sft
 logging_steps: 10
 save_steps: 100
 plot_loss: true
@@ -47,4 +47,4 @@ eval_strategy: steps
 eval_steps: 50
 
 report_to: wandb
-run_name: qwen_3_sft
+run_name: qwen_3_sft_acc
