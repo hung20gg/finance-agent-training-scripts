@@ -1,6 +1,6 @@
 {
     "message_sql_clean": {
-      "file_name": "output_sharegpt.jsonl",
+      "file_name": "output_sharegpt_clean.jsonl",
       "formatting": "sharegpt",
       "columns": {
         "messages": "conversations",
