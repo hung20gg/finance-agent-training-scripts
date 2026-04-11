@@ -43,7 +43,7 @@ patch_file "$SCRIPT_DIR/config/dataset_info.json" \
            "$SCRIPT_DIR/../LlamaFactory/data/dataset_info.json"
 
 patch_file "$SCRIPT_DIR/config/qwen3_lora_sft.yaml" \
-           "$SCRIPT_DIR/../LlamaFactory/qwen3_lora_sft.py"
+           "$SCRIPT_DIR/../LlamaFactory/qwen3_lora_sft.yaml"
 
 patch_file "$SCRIPT_DIR/data/output_sharegpt_clean.jsonl" \
            "$SCRIPT_DIR/../LlamaFactory/data/output_sharegpt_clean.jsonl"
