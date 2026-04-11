@@ -24,7 +24,7 @@ dataloader_num_workers: 4
 ### output
 output_dir: saves/qwen3-4b-acc/lora/sft
 logging_steps: 10
-save_steps: 100
+save_steps: 250
 plot_loss: true
 overwrite_output_dir: true
 save_only_model: false
