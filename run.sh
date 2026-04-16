@@ -36,4 +36,4 @@ LOG_FILE="$SCRIPT_DIR/logs/training_${SIZE}_${TIMESTAMP}.log"
 
 cd ${SCRIPT_DIR}/LlamaFactory
 
-llamafactory-cli train qwen3_lora_sft.yaml 
+llamafactory-cli train qwen3_full_sft.yaml 
