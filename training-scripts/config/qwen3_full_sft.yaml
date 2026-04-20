@@ -10,7 +10,7 @@ deepspeed: examples/deepspeed/ds_z3_config.json  # choices: [ds_z0_config.json, 
 
 
 ### dataset
-dataset: message_sql_acc
+dataset: message_sql_clean
 template: qwen3
 cutoff_len: 20000
 max_samples: 50000
